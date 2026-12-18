@@ -1,0 +1,30 @@
+MEMBANGUN APK DLMS MINI SECARA ONLINE (TANPA ANDROID STUDIO)
+
+PERSIAPAN
+1. Buat/login akun GitHub di https://github.com
+2. Buat repository baru, misalnya DLMS-MINI-Android.
+3. Untuk privasi, pilih Private.
+4. Ekstrak ZIP ini di komputer.
+5. Unggah ISI folder proyek (termasuk folder .github) ke repository GitHub.
+   Pastikan settings.gradle, build.gradle, gradle.properties, folder app,
+   dan .github/workflows/android-apk.yml berada di root repository.
+6. Commit/upload ke branch main.
+
+MENJALANKAN BUILD
+1. Buka repository di GitHub.
+2. Pilih tab Actions.
+3. Pilih workflow "Build DLMS MINI APK".
+4. Klik Run workflow, pilih branch main, lalu Run workflow.
+   (Workflow juga otomatis berjalan setiap ada push ke main.)
+5. Tunggu sampai proses selesai dan status berwarna hijau.
+6. Buka hasil workflow yang selesai.
+7. Di bagian Artifacts, unduh "DLMS-MINI-debug-APK".
+8. Ekstrak ZIP artifact; di dalamnya ada app-debug.apk.
+9. Pindahkan APK ke HP Android dan pasang.
+
+CATATAN
+- Build online menghasilkan APK debug yang ditandatangani otomatis untuk uji coba.
+- Ini bukan APK release untuk Google Play.
+- Jika build gagal, buka workflow run lalu bagian Build debug APK dan kirim
+  teks error merah/log kepada pembantu agar bisa diperbaiki.
+- Jangan mengunggah password, API key, atau file signing key ke repository.
